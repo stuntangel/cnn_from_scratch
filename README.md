@@ -1,0 +1,1 @@
+gcc CNN.c -lm
